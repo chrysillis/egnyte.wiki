@@ -1,11 +1,11 @@
 Welcome to the Egnyte wiki!
 
 1. If you are deploying to an Active Directory environment, you will need the following 3 files:
-* [Deploy-Egnyte.ps1](https://github.com/chrysillis/egnyte/blob/main/Deploy-Egnyte.ps1)
+* [Deploy-Egnyte-AD.ps1](https://github.com/chrysillis/egnyte/blob/main/Deploy-Egnyte-AD.ps1)
 * [Mount-Egnyte-AD.ps1](https://github.com/chrysillis/egnyte/blob/main/Mount-Egnyte-AD.ps1)
 * [client-drives-generic.csv](https://github.com/chrysillis/egnyte/blob/main/client-drives-generic.csv)
 2. If you are deploying to an Intune environment, you will need the following 3 files instead:
-* [Deploy-Egnyte.ps1](https://github.com/chrysillis/egnyte/blob/main/Deploy-Egnyte.ps1)
+* [Deploy-Egnyte-Intune.ps1](https://github.com/chrysillis/egnyte/blob/main/Deploy-Egnyte-Intune.ps1)
 * [Mount-Egnyte-Intune.ps1](https://github.com/chrysillis/egnyte/blob/main/Mount-Egnyte-Intune.ps1)
 * [client-drives-generic.csv](https://github.com/chrysillis/egnyte/blob/main/client-drives-generic.csv)
 3. Deploy-Egnyte.ps1 will need to be run as an administrator to set the firewall rules and install the application.
