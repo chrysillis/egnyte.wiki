@@ -1,13 +1,12 @@
-The scripts for Active Directory are intended to be deployed using Group Policy. You only need 1 policy to deploy both scripts.
+The scripts for Active Directory are intended to be deployed using Group Policy. You only need 1 policy to deploy the scripts.
 
 1. Copy the 3 files to your SYSVOL scripts folder. The location on your domain controller is here: `C:\Windows\SYSVOL\sysvol\domain.local\scripts`
 2. Replace domain.local with your local Active Directory domain name.
-3. Rename the client-drives-generic.csv to client-drives.csv.
 4. Create a new group policy object. Name is something like "Egnyte Drive Mapping" or "Network Drive Mapping". The label is up to you.
 5. Edit the object and navigate to _Computer Configuration > Preferences > Windows Settings > Files_.
 6. Right-click the empty space and select _New > File_.
 7. Change action to Replace. For the Source files(s) enter `\\domain.local\SYSVOL\domain.local\scripts\client-drives.csv` making sure to replace the domain.local with your own AD domain.
-8. For the Destination File enter `C:\Deploy\Egnyte\client-drives.csv` and then click OK to save changes.
+8. For the Destination File enter `C:\Deploy\Egnyte\Client-Drives-AD.csv` and then click OK to save changes.
 9. Repeat steps 7 and 8 for each of the 3 files.
 10. Next, navigate to _Computer Configuration > Preferences > Windows Settings > Folders_. Right-click in the empty space and select _New > Folder_.
 11. Leave action alone as Update.
