@@ -1,3 +1,4 @@
+The scripts for Intune are intended to be deployed using Microsoft's MDM tool Intune.
 1. You will need an Azure subscription before proceeding as well as Intune licenses.
 3. Create security groups in Azure Active Directory that correspond to each drive you wish to map.
 4. Copy the Object ID of each group you created and save for later.
